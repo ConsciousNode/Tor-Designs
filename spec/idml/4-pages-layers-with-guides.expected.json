@@ -1,0 +1,120 @@
+{
+ "pages": [
+  {
+   "name": "1",
+   "w": 7.874,
+   "h": 10.5512
+  },
+  {
+   "name": "2",
+   "w": 7.874,
+   "h": 10.5512
+  },
+  {
+   "name": "3",
+   "w": 7.874,
+   "h": 10.5512
+  },
+  {
+   "name": "4",
+   "w": 7.874,
+   "h": 10.5512
+  }
+ ],
+ "frames": [
+  {
+   "id": "u121",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 0.7612,
+   "y": 1.1549,
+   "w": 4.2388,
+   "h": 3.5827,
+   "story": "u10f",
+   "image": false
+  },
+  {
+   "id": "u138",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 5.0787,
+   "y": 3.5433,
+   "w": 2.0079,
+   "h": 1.1417,
+   "story": "u126",
+   "image": false
+  },
+  {
+   "id": "uf2",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 0.6824,
+   "y": 0.6955,
+   "w": 6.4961,
+   "h": 4.042,
+   "story": "ue0",
+   "image": false
+  },
+  {
+   "id": "uf5",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 0.6824,
+   "y": 4.9606,
+   "w": 2.5984,
+   "h": 4.042,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "uf6",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 3.4646,
+   "y": 4.9606,
+   "w": 3.7139,
+   "h": 4.042,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "uf7",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 0.6824,
+   "y": 9.147,
+   "w": 6.4961,
+   "h": 0.748,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u10b",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 1.1811,
+   "y": 0.6955,
+   "w": 5.3412,
+   "h": 0.4199,
+   "story": "uf9",
+   "image": false
+  },
+  {
+   "id": "u124",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 5.0787,
+   "y": 1.1549,
+   "w": 2.0079,
+   "h": 2.3885,
+   "story": null,
+   "image": false
+  }
+ ],
+ "stories": {
+  "u126": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.",
+  "u10f": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\nNeque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?",
+  "ue0": "",
+  "uf9": "My Main Article Title\nAnd a subtitle"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "pages": [
+  {
+   "name": "1",
+   "w": 8.2677,
+   "h": 10.7087
+  }
+ ],
+ "frames": [
+  {
+   "id": "u11b",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 5.4724,
+   "y": 7.688,
+   "w": 2.4803,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u11c",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 2.8937,
+   "y": 7.688,
+   "w": 2.4803,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u11d",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 0.315,
+   "y": 7.688,
+   "w": 2.4803,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u11e",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 0.315,
+   "y": 5.3616,
+   "w": 2.4803,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u11f",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 5.4724,
+   "y": 5.3616,
+   "w": 2.4803,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u120",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 0.315,
+   "y": 3.0351,
+   "w": 2.4803,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u121",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 2.8937,
+   "y": 3.0352,
+   "w": 2.4803,
+   "h": 4.6063,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u122",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 5.4724,
+   "y": 3.0351,
+   "w": 2.4803,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u123",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 0.315,
+   "y": 0.7087,
+   "w": 7.6378,
+   "h": 2.2835,
+   "story": null,
+   "image": false
+  },
+  {
+   "id": "u138",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 1.7549,
+   "y": 0.2756,
+   "w": 2.4125,
+   "h": 0.3385,
+   "story": "u126",
+   "image": false
+  },
+  {
+   "id": "u283",
+   "kind": "GraphicLine",
+   "page": "1",
+   "x": -0.1969,
+   "y": 10.0394,
+   "w": 8.6614,
+   "h": 0.0,
+   "story": null,
+   "image": false
+  }
+ ],
+ "stories": {
+  "u126": "HEADLINE"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "pages": [
+  {
+   "name": "1",
+   "w": 7.874,
+   "h": 10.5512
+  }
+ ],
+ "frames": [
+  {
+   "id": "u182",
+   "kind": "Rectangle",
+   "page": "1",
+   "x": 2.2546,
+   "y": 0.6549,
+   "w": 3.5958,
+   "h": 1.9567,
+   "story": null,
+   "image": true
+  },
+  {
+   "id": "u185",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 2.2467,
+   "y": 2.6903,
+   "w": 3.5958,
+   "h": 0.2625,
+   "story": "u188",
+   "image": false
+  },
+  {
+   "id": "u19c",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 2.2467,
+   "y": 3.0184,
+   "w": 3.5958,
+   "h": 1.6142,
+   "story": "u19f",
+   "image": false
+  },
+  {
+   "id": "u1d4",
+   "kind": "TextFrame",
+   "page": "1",
+   "x": 2.1916,
+   "y": 0.5906,
+   "w": 3.7139,
+   "h": 4.042,
+   "story": "u1db",
+   "image": false
+  }
+ ],
+ "stories": {
+  "u1db": "",
+  "u19f": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.\n\nLorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt.",
+  "u188": "THE HEADLINE HERE"
+ }
+}

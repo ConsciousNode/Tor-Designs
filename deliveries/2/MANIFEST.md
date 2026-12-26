@@ -1,0 +1,20 @@
+# Manifest (SHA-256)
+
+- `FORMAT.md` `cd2b21b31d1a9c3da3e9befe23ee2d406b13f8fface950ec3eb0c451bcb7b7e8`
+- `LIFTS.md` `91baac272cf3d5b3684c78e2a692143e15b449802c039690a5d4eb01992f34ae`
+- `REPORT.md` `c6904d492ca448ef55358a8be33e799b4fa5d4ffd4825854389d6953d1105542`
+- `build.py` `68bcab10b35cb0c9df38fdc6699bf680b66de15997fff0c639997c3e1cd6d55e`
+- `generate_report.py` `ea335ace3489f542e70c5009ebc23d285529b2ccb7d9fd31c179be610296502e`
+- `results.jsonl` `e9829385319feb85c3fd321b2114361d384a4c06f363681019ec6523b676f408`
+- `src/01_utils_zip.js` `6a5d51df4c2ffc2ad3c11b09316674816e269fdcf740ee7ff41e0990f0ba2762`
+- `src/02_fonts_text.js` `ea27cb324d3d5228ba96d047326e0016bbd148087bfc6cfb2bf80796b5a542f9`
+- `src/03_images_color.js` `90a85d0d4d3e1e407e34044bba081bd8871062dbff2dd39eb7b4621cfc52dd87`
+- `src/04_document_model.js` `c670f7743971e4c217c1bfd46051f349eed0deda991752e80aa9dd70c8a30028`
+- `src/05_idml.js` `2bb5f6478177cbfa0e34bf3fa6a2d831fb3ee3bee1b7363ce7108e0ad31b4e74`
+- `src/06_pdf_export.js` `68f5dbeb0fb6701e6c3580fddd85a38a71be0ee7080a91a410ce6ab0a12823fb`
+- `src/07_canvas_renderer.js` `462c9435d2fd1c47a565a09747f8acb391f56c931e23d34703f4f21e5135ca0d`
+- `src/08_ui_app.js` `03ffd4163440ff3f07e0365d621248dfbdda7d86301c201e2a86dbba8a269767`
+- `src/styles.css` `7edaa995ec82faa90be4315cf28da6218495e528f5dd23b668b43ce8a77ec96f`
+- `src/template.html` `f40369e3b0fdf04d0ae94f30f2ee4b6a1059fabded7ec3ae94f5414778d2cf3f`
+- `tests/run_tests.py` `86d575637512e50af28031531a08e0afb979b877601f2b3e2d2c24b123791a3d`
+- `tor-designs.html` `139041b0d5c7b3944b04cbf0967dc64c3cbc152dd75f050f62880ed00fd65649`

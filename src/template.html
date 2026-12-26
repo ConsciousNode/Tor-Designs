@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!--
+  Tor Designs — Offline Single-File Page Layout Studio
+  MIT Licence. Zero external dependencies, zero network requests.
+  Opens IDML files.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tor Designs — Page Layout Studio</title>
+<style>
+/*__INLINE_CSS__*/
+</style>
+</head>
+<body data-theme="dark">
+<div id="app-shell">
+  <header id="top-bar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>Tor Designs</span>
+      <span id="version-badge" class="ver-badge"></span>
+    </div>
+    <button id="btn-new" class="top-btn">New</button>
+    <button id="btn-open" class="top-btn">Open</button>
+    <button id="btn-sample" class="top-btn accent">Sample Comic</button>
+    <button id="btn-save" class="top-btn">Save .tord</button>
+    <button id="btn-place" class="top-btn">Place</button>
+    <button id="btn-export-pdf" class="top-btn">Export PDF</button>
+    <button id="btn-export-idml" class="top-btn">Export IDML</button>
+    <div class="spacer"></div>
+    <button id="btn-theme" class="top-btn" title="Toggle Dark/Light Theme">Theme</button>
+    <button id="btn-shortcuts" class="top-btn">Shortcuts</button>
+    <button id="btn-help" class="top-btn">Help</button>
+  </header>
+  <div id="context-bar"></div>
+  <div id="top-banner" class="top-banner"></div>
+  <main id="workspace">
+    <aside id="left-toolbar" aria-label="Tools"></aside>
+    <section id="canvas-wrap">
+      <canvas id="studio-canvas"></canvas>
+    </section>
+    <aside id="right-dock" aria-label="Panels">
+      <nav id="panel-tabs"></nav>
+      <div id="panel-body"></div>
+    </aside>
+  </main>
+  <footer id="status-bar"></footer>
+</div>
+<div id="modal-root"></div>
+<div id="toast-msg" class="toast"></div>
+<input id="hidden-file-input" type="file" accept=".tord,.idml,.indd,.zip" style="display:none" />
+<input id="hidden-place-input" type="file" accept="image/*,.tif,.tiff,.psd,.svg,.pdf" multiple style="display:none" />
+<input id="hidden-font-input" type="file" accept=".ttf,.otf" multiple style="display:none" />
+<script>
+/*__INLINE_ASSETS__*/
+/*__INLINE_JS__*/
+</script>
+</body>
+</html>
